@@ -81,18 +81,6 @@ The project includes the following graphs:
 
 ![Streamlit Application](images/streamlit_app.png)
 
-### Average Delivery Time by Weather
-
-![Average Delivery Time by Weather](images/average_delivery_time_by_weather.png)
-
-### Average Delivery Time by Traffic Level
-
-![Average Delivery Time by Traffic Level](images/average_delivery_time_by_traffic.png)
-
-### Correlation Heatmap
-
-![Correlation Heatmap](images/correlation_heatmap.png)
-
 ---
 
 ## 🚀 How to Run
